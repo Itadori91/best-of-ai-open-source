@@ -1,0 +1,600 @@
+configuration:
+  markdown_header_file: "config/header.md"
+  markdown_footer_file: "config/footer.md"
+  min_stars: 100
+  min_projectrank: 5
+  require_license: False
+  project_inactive_months: 6
+  project_dead_months: 12
+
+categories:
+  - category: "llm-frameworks"
+    title: "LLM Frameworks & Libraries"
+    subtitle: "Frameworks and libraries for building, training, and deploying Large Language Models"
+
+  - category: "multimodal-ai"
+    title: "Multimodal AI"
+    subtitle: "Libraries for building AI systems that work with text, images, audio, and video"
+
+  - category: "ai-agents"
+    title: "AI Agents & Orchestration"
+    subtitle: "Frameworks for building autonomous AI agents and multi-agent systems"
+
+  - category: "vector-databases"
+    title: "Vector Databases & Search"
+    subtitle: "Vector databases, embedding stores, and semantic search solutions"
+
+  - category: "rag-frameworks"
+    title: "RAG & Knowledge Systems"
+    subtitle: "Retrieval-Augmented Generation frameworks and knowledge management systems"
+
+  - category: "ml-training"
+    title: "ML Training & Fine-tuning"
+    subtitle: "Tools and frameworks for training and fine-tuning AI models"
+
+  - category: "ai-evaluation"
+    title: "AI Evaluation & Testing"
+    subtitle: "Tools for evaluating, benchmarking, and testing AI models"
+
+  - category: "computer-vision"
+    title: "Computer Vision"
+    subtitle: "State-of-the-art computer vision models and frameworks"
+
+  - category: "audio-ai"
+    title: "Audio & Speech AI"
+    subtitle: "Speech recognition, text-to-speech, and audio processing AI tools"
+
+  - category: "ai-deployment"
+    title: "AI Model Deployment"
+    subtitle: "Tools for deploying and serving AI models in production"
+
+  - category: "dev-tools"
+    title: "AI Development Tools"
+    subtitle: "Development tools, IDEs, and utilities for AI development"
+
+  - category: "ai-scraping"
+    title: "AI Web Scraping & Automation"
+    subtitle: "AI-powered web scraping, browser automation, and data extraction tools"
+
+  - category: "ai-search"
+    title: "AI-Powered Search"
+    subtitle: "Intelligent search engines and AI-enhanced search solutions"
+
+  - category: "ai-productivity"
+    title: "AI Productivity & Workflow"
+    subtitle: "AI tools for enhancing productivity, note-taking, and workflow automation"
+
+  - category: "ai-security"
+    title: "AI Security & Privacy"
+    subtitle: "AI-focused security tools, privacy protection, and model safety"
+
+  - category: "datasets"
+    title: "Datasets & Data Tools"
+    subtitle: "High-quality datasets and data processing tools for AI"
+
+projects:
+  # LLM Frameworks & Libraries
+  - name: "transformers"
+    github_id: "huggingface/transformers"
+    category: "llm-frameworks"
+    description: "State-of-the-art Machine Learning for PyTorch, TensorFlow, and JAX"
+
+  - name: "llama.cpp"
+    github_id: "ggerganov/llama.cpp"
+    category: "llm-frameworks"
+    description: "Port of Facebook's LLaMA model in C/C++"
+
+  - name: "ollama"
+    github_id: "ollama/ollama"
+    category: "llm-frameworks"
+    description: "Get up and running with Llama 2, Mistral, Gemma, and other large language models"
+
+  - name: "vllm"
+    github_id: "vllm-project/vllm"
+    category: "llm-frameworks"
+    description: "A high-throughput and memory-efficient inference and serving engine for LLMs"
+
+  - name: "langchain"
+    github_id: "langchain-ai/langchain"
+    category: "llm-frameworks"
+    description: "Build applications with LLMs through composability"
+
+  - name: "llamaindex"
+    github_id: "run-llama/llama_index"
+    category: "llm-frameworks"
+    description: "LlamaIndex is a data framework for your LLM applications"
+
+  - name: "axolotl"
+    github_id: "OpenAccess-AI-Collective/axolotl"
+    category: "llm-frameworks"
+    description: "Go ahead and axolotl questions - a tool for finetuning various AI models"
+
+  - name: "unsloth"
+    github_id: "unslothai/unsloth"
+    category: "llm-frameworks"
+    description: "Finetune Llama 3.1, Mistral, Phi & Gemma LLMs 2-5x faster with 80% less memory"
+
+  - name: "lmstudio"
+    github_id: "lmstudio-ai/lms"
+    category: "llm-frameworks"
+    description: "LM Studio - Discover, download, and run local LLMs"
+
+  # Multimodal AI
+  - name: "open-webui"
+    github_id: "open-webui/open-webui"
+    category: "multimodal-ai"
+    description: "User-friendly WebUI for LLMs (Formerly Ollama WebUI)"
+
+  - name: "comfyui"
+    github_id: "comfyanonymous/ComfyUI"
+    category: "multimodal-ai"
+    description: "The most powerful and modular stable diffusion GUI, api and backend with a graph/nodes interface"
+
+  - name: "automatic1111"
+    github_id: "AUTOMATIC1111/stable-diffusion-webui"
+    category: "multimodal-ai"
+    description: "Stable Diffusion web UI"
+
+  - name: "invokeai"
+    github_id: "invoke-ai/InvokeAI"
+    category: "multimodal-ai"
+    description: "InvokeAI is a leading creative engine for Stable Diffusion models"
+
+  - name: "diffusers"
+    github_id: "huggingface/diffusers"
+    category: "multimodal-ai"
+    description: "Diffusers: State-of-the-art diffusion models for image and audio generation"
+
+  - name: "faceswap"
+    github_id: "deepfakes/faceswap"
+    category: "multimodal-ai"
+    description: "Deepfakes Software For All"
+
+  - name: "insightface"
+    github_id: "deepinsight/insightface"
+    category: "multimodal-ai"
+    description: "State-of-the-art 2D and 3D Face Analysis Project"
+
+  - name: "yolov5"
+    github_id: "ultralytics/yolov5"
+    category: "computer-vision"
+    description: "YOLOv5 in PyTorch > ONNX > CoreML > TFLite"
+
+  - name: "ultralytics"
+    github_id: "ultralytics/ultralytics"
+    category: "computer-vision"
+    description: "NEW - YOLOv8 in PyTorch > ONNX > OpenVINO > CoreML > TFLite"
+
+  # AI Agents & Orchestration
+  - name: "autogen"
+    github_id: "microsoft/autogen"
+    category: "ai-agents"
+    description: "A programming framework for agentic AI"
+
+  - name: "crewai"
+    github_id: "joaomdmoura/crewAI"
+    category: "ai-agents"
+    description: "Framework for orchestrating role-playing, autonomous AI agents"
+
+  - name: "camel"
+    github_id: "camel-ai/camel"
+    category: "ai-agents"
+    description: "Communicative Agents for Mind Exploration of Large Language Model Society"
+
+  - name: "superagi"
+    github_id: "TransformerOptimus/SuperAGI"
+    category: "ai-agents"
+    description: "A dev-first open source autonomous AI agent framework"
+
+  - name: "autogpt"
+    github_id: "Significant-Gravitas/AutoGPT"
+    category: "ai-agents"
+    description: "AutoGPT is the vision of accessible AI for everyone, to use and to build on"
+
+  - name: "langflow"
+    github_id: "langflow-ai/langflow"
+    category: "ai-agents"
+    description: "Langflow is a visual framework for building multi-agent and RAG applications"
+
+  - name: "swarmzero"
+    github_id: "swarmzero/swarmzero"
+    category: "ai-agents"
+    description: "SwarmZero is an AI agent framework for real-world applications"
+
+  # Vector Databases & Search
+  - name: "chroma"
+    github_id: "chroma-core/chroma"
+    category: "vector-databases"
+    description: "The AI-native open-source embedding database"
+
+  - name: "weaviate"
+    github_id: "weaviate/weaviate"
+    category: "vector-databases"
+    description: "Weaviate is an open source vector database that stores both objects and vectors"
+
+  - name: "milvus"
+    github_id: "milvus-io/milvus"
+    category: "vector-databases"
+    description: "A cloud-native vector database, storage for next generation AI applications"
+
+  - name: "qdrant"
+    github_id: "qdrant/qdrant"
+    category: "vector-databases"
+    description: "Qdrant - High-performance, massive-scale Vector Database for the next generation of AI"
+
+  - name: "vespa"
+    github_id: "vespa-engine/vespa"
+    category: "vector-databases"
+    description: "The open big data serving engine"
+
+  - name: "pgvector"
+    github_id: "pgvector/pgvector"
+    category: "vector-databases"
+    description: "Open-source vector similarity search for Postgres"
+
+  - name: "faiss"
+    github_id: "facebookresearch/faiss"
+    category: "vector-databases"
+    description: "A library for efficient similarity search and clustering of dense vectors"
+
+  # RAG & Knowledge Systems
+  - name: "dspy"
+    github_id: "stanfordnlp/dspy"
+    category: "rag-frameworks"
+    description: "DSPy: The framework for programming—not prompting—foundation models"
+
+  - name: "haystack"
+    github_id: "deepset-ai/haystack"
+    category: "rag-frameworks"
+    description: "AI orchestration framework to build customizable, production-ready LLM applications"
+
+  - name: "verba"
+    github_id: "weaviate/Verba"
+    category: "rag-frameworks"
+    description: "Retrieval Augmented Generation (RAG) chatbot powered by Weaviate"
+
+  - name: "ragas"
+    github_id: "explodinggradients/ragas"
+    category: "rag-frameworks"
+    description: "Evaluation framework for your Retrieval Augmented Generation (RAG) pipelines"
+
+  - name: "graphrag"
+    github_id: "microsoft/graphrag"
+    category: "rag-frameworks"
+    description: "A modular graph-based Retrieval-Augmented Generation (RAG) system"
+
+  - name: "quivr"
+    github_id: "StanGirard/quivr"
+    category: "rag-frameworks"
+    description: "Your GenAI Second Brain - A personal productivity assistant"
+
+  # ML Training & Fine-tuning
+  - name: "pytorch"
+    github_id: "pytorch/pytorch"
+    category: "ml-training"
+    description: "Tensors and Dynamic neural networks in Python with strong GPU acceleration"
+
+  - name: "tensorflow"
+    github_id: "tensorflow/tensorflow"
+    category: "ml-training"
+    description: "An Open Source Machine Learning Framework for Everyone"
+
+  - name: "jax"
+    github_id: "google/jax"
+    category: "ml-training"
+    description: "Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU"
+
+  - name: "lightning"
+    github_id: "Lightning-AI/lightning"
+    category: "ml-training"
+    description: "Deep learning framework to train, deploy, and ship AI products Lightning fast"
+
+  - name: "wandb"
+    github_id: "wandb/wandb"
+    category: "ml-training"
+    description: "A tool for visualizing and tracking your machine learning experiments"
+
+  - name: "mlflow"
+    github_id: "mlflow/mlflow"
+    category: "ml-training"
+    description: "Open source platform for the machine learning lifecycle"
+
+  - name: "accelerate"
+    github_id: "huggingface/accelerate"
+    category: "ml-training"
+    description: "A simple way to train and use PyTorch models with multi-GPU, TPU, mixed-precision"
+
+  - name: "deepspeed"
+    github_id: "microsoft/DeepSpeed"
+    category: "ml-training"
+    description: "DeepSpeed is a deep learning optimization library"
+
+  # AI Evaluation & Testing
+  - name: "lm-evaluation-harness"
+    github_id: "EleutherAI/lm-evaluation-harness"
+    category: "ai-evaluation"
+    description: "A framework for few-shot evaluation of autoregressive language models"
+
+  - name: "openai-evals"
+    github_id: "openai/evals"
+    category: "ai-evaluation"
+    description: "Evals is a framework for evaluating LLMs and LLM systems"
+
+  - name: "promptfoo"
+    github_id: "promptfoo/promptfoo"
+    category: "ai-evaluation"
+    description: "Test your prompts, models, and RAGs. Catch regressions and improve performance"
+
+  - name: "giskard"
+    github_id: "Giskard-AI/giskard"
+    category: "ai-evaluation"
+    description: "Open-Source CI/CD platform for ML teams"
+
+  - name: "deepeval"
+    github_id: "confident-ai/deepeval"
+    category: "ai-evaluation"
+    description: "The LLM Evaluation Framework"
+
+  # Computer Vision
+  - name: "detectron2"
+    github_id: "facebookresearch/detectron2"
+    category: "computer-vision"
+    description: "Detectron2 is a platform for object detection, segmentation and other visual recognition tasks"
+
+  - name: "mmdetection"
+    github_id: "open-mmlab/mmdetection"
+    category: "computer-vision"
+    description: "OpenMMLab Detection Toolbox and Benchmark"
+
+  - name: "segment-anything"
+    github_id: "facebookresearch/segment-anything"
+    category: "computer-vision"
+    description: "The repository provides code for running inference with the SegmentAnything Model (SAM)"
+
+  - name: "mediapipe"
+    github_id: "google/mediapipe"
+    category: "computer-vision"
+    description: "Cross-platform, customizable ML solutions for live and streaming media"
+
+  - name: "timm"
+    github_id: "huggingface/pytorch-image-models"
+    category: "computer-vision"
+    description: "PyTorch image models, scripts, pretrained weights"
+
+  - name: "kornia"
+    github_id: "kornia/kornia"
+    category: "computer-vision"
+    description: "Geometric Computer Vision Library for Spatial AI"
+
+  # Audio & Speech AI
+  - name: "whisper"
+    github_id: "openai/whisper"
+    category: "audio-ai"
+    description: "Robust Speech Recognition via Large-Scale Weak Supervision"
+
+  - name: "whisper.cpp"
+    github_id: "ggerganov/whisper.cpp"
+    category: "audio-ai"
+    description: "Port of OpenAI's Whisper model in C/C++"
+
+  - name: "faster-whisper"
+    github_id: "guillaumekln/faster-whisper"
+    category: "audio-ai"
+    description: "Faster Whisper transcription with CTranslate2"
+
+  - name: "coqui-tts"
+    github_id: "coqui-ai/TTS"
+    category: "audio-ai"
+    description: "A deep learning toolkit for Text-to-Speech, battle-tested in research and production"
+
+  - name: "bark"
+    github_id: "suno-ai/bark"
+    category: "audio-ai"
+    description: "Text-Prompted Generative Audio Model"
+
+  - name: "speechbrain"
+    github_id: "speechbrain/speechbrain"
+    category: "audio-ai"
+    description: "A PyTorch-based Speech Toolkit"
+
+  - name: "demucs"
+    github_id: "adefossez/demucs"
+    category: "audio-ai"
+    description: "Code for the paper Hybrid Spectrogram and Waveform Source Separation"
+
+  # AI Model Deployment
+  - name: "triton"
+    github_id: "triton-inference-server/server"
+    category: "ai-deployment"
+    description: "The Triton Inference Server provides an optimized cloud and edge inferencing solution"
+
+  - name: "bentoml"
+    github_id: "bentoml/BentoML"
+    category: "ai-deployment"
+    description: "The easiest way to serve AI apps and models"
+
+  - name: "ray"
+    github_id: "ray-project/ray"
+    category: "ai-deployment"
+    description: "Ray is a unified framework for scaling AI and Python applications"
+
+  - name: "torchserve"
+    github_id: "pytorch/serve"
+    category: "ai-deployment"
+    description: "Serve, optimize and scale PyTorch models in production"
+
+  - name: "seldon-core"
+    github_id: "SeldonIO/seldon-core"
+    category: "ai-deployment"
+    description: "Machine Learning Deployment for Kubernetes"
+
+  - name: "kserve"
+    github_id: "kserve/kserve"
+    category: "ai-deployment"
+    description: "Standardized Serverless ML Inference Platform on Kubernetes"
+
+  # AI Development Tools
+  - name: "cursor"
+    github_id: "getcursor/cursor"
+    category: "dev-tools"
+    description: "The AI Code Editor"
+
+  - name: "continue"
+    github_id: "continuedev/continue"
+    category: "dev-tools"
+    description: "The leading open-source AI code assistant"
+
+  - name: "codeium"
+    github_id: "Exafunction/codeium.vim"
+    category: "dev-tools"
+    description: "Free, ultrafast Copilot alternative for Vim and Neovim"
+
+  - name: "aider"
+    github_id: "paul-gauthier/aider"
+    category: "dev-tools"
+    description: "aider is AI pair programming in your terminal"
+
+  - name: "copilot-workspace"
+    github_id: "github/copilot-workspace"
+    category: "dev-tools"
+    description: "Your AI-powered development environment"
+
+  - name: "tabby"
+    github_id: "TabbyML/tabby"
+    category: "dev-tools"
+    description: "Self-hosted AI coding assistant"
+
+  - name: "codegeex"
+    github_id: "THUDM/CodeGeeX"
+    category: "dev-tools"
+    description: "CodeGeeX: An Open Multilingual Code Generation Model"
+
+  # Datasets & Data Tools
+  - name: "datasets"
+    github_id: "huggingface/datasets"
+    category: "datasets"
+    description: "The largest hub of ready-to-use datasets for ML models"
+
+  - name: "dvc"
+    github_id: "iterative/dvc"
+    category: "datasets"
+    description: "Data Version Control | Git for Data & Models"
+
+  - name: "label-studio"
+    github_id: "heartexlabs/label-studio"
+    category: "datasets"
+    description: "Label Studio is a multi-type data labeling and annotation tool"
+
+  - name: "cleanlab"
+    github_id: "cleanlab/cleanlab"
+    category: "datasets"
+    description: "The standard data-centric AI package for data quality and machine learning"
+
+  - name: "great-expectations"
+    github_id: "great-expectations/great_expectations"
+    category: "datasets"
+    description: "Always know what to expect from your data"
+
+  - name: "pandas-ai"
+    github_id: "Sinaptik-AI/pandas-ai"
+    category: "datasets"
+    description: "Chat with your data (SQL, CSV, pandas, polars, noSQL, etc)"
+
+  # AI Web Scraping & Automation
+  - name: "playwright"
+    github_id: "microsoft/playwright"
+    category: "ai-scraping"
+    description: "Playwright is a framework for Web Testing and Automation"
+
+  - name: "scrapfly"
+    github_id: "scrapfly/scrapfly-scrapers"
+    category: "ai-scraping"
+    description: "Production-ready web scraping examples and datasets"
+
+  - name: "crawl4ai"
+    github_id: "unclecode/crawl4ai"
+    category: "ai-scraping"
+    description: "Open-source LLM Friendly Web Crawler & scraper"
+
+  - name: "firecrawl"
+    github_id: "mendableai/firecrawl"
+    category: "ai-scraping"
+    description: "Turn entire websites into LLM-ready markdown or structured data"
+
+  - name: "browserbase"
+    github_id: "browserbase/quickstart-playwright-js"
+    category: "ai-scraping"
+    description: "Headless browser infrastructure for AI agents and web scraping"
+
+  # AI-Powered Search
+  - name: "searxng"
+    github_id: "searxng/searxng"
+    category: "ai-search"
+    description: "SearXNG is a free internet metasearch engine"
+
+  - name: "perplexity"
+    github_id: "perplexity-ai/pplx-api-search-engine"
+    category: "ai-search"
+    description: "Search API for AI-powered search experiences"
+
+  - name: "you-search"
+    github_id: "you-com/YouSearchAPI"
+    category: "ai-search"
+    description: "AI-powered search API with real-time results"
+
+  - name: "tavily"
+    github_id: "tavily-ai/tavily-python"
+    category: "ai-search"
+    description: "Search API optimized for LLMs and AI agents"
+
+  # AI Productivity & Workflow
+  - name: "obsidian-copilot"
+    github_id: "logancyang/obsidian-copilot"
+    category: "ai-productivity"
+    description: "AI assistant for Obsidian note-taking"
+
+  - name: "notion-ai"
+    github_id: "NotionAI/notion-sdk-py"
+    category: "ai-productivity"
+    description: "Official Python SDK for Notion API with AI capabilities"
+
+  - name: "mem0"
+    github_id: "mem0ai/mem0"
+    category: "ai-productivity"
+    description: "The memory layer for personalized AI"
+
+  - name: "n8n"
+    github_id: "n8n-io/n8n"
+    category: "ai-productivity"
+    description: "Workflow automation tool with AI integrations"
+
+  - name: "zapier-ai"
+    github_id: "zapier/zapier-platform"
+    category: "ai-productivity"
+    description: "Build AI-powered workflow automations"
+
+  # AI Security & Privacy
+  - name: "guardrails"
+    github_id: "guardrails-ai/guardrails"
+    category: "ai-security"
+    description: "A Python package for specifying structure and type, validating and correcting LLM outputs"
+
+  - name: "rebuff"
+    github_id: "protectai/rebuff"
+    category: "ai-security"
+    description: "Prompt injection detection framework"
+
+  - name: "adversarial-robustness-toolbox"
+    github_id: "Trusted-AI/adversarial-robustness-toolbox"
+    category: "ai-security"
+    description: "Python library for Machine Learning Security"
+
+  - name: "llm-guard"
+    github_id: "protectai/llm-guard"
+    category: "ai-security"
+    description: "The Security Toolkit for LLM Interactions"
+
+  - name: "garak"
+    github_id: "leondz/garak"
+    category: "ai-security"
+    description: "LLM vulnerability scanner"
